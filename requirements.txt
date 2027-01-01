@@ -1,4 +1,10 @@
+# google-genai
+# python-dotenv
+# numpy
+# tiktoken
+fastapi
+uvicorn
 google-genai
+chromadb
 python-dotenv
-numpy
-tiktoken
+pydantic
